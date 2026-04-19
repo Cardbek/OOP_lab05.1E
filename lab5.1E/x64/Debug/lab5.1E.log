@@ -1,0 +1,14 @@
+﻿  Source.cpp
+D:\Coding\OOP\lab5.1E\lab5.1E\CharLine.h(19,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '../lab5.1E/Source.cpp')
+  
+D:\Coding\OOP\lab5.1E\lab5.1E\CharLine.h(28,34): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '../lab5.1E/Source.cpp')
+  
+D:\Coding\OOP\lab5.1E\lab5.1E\CharLine.h(31,44): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '../lab5.1E/Source.cpp')
+  
+D:\Coding\OOP\lab5.1E\lab5.1E\CharLine.h(44,42): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '../lab5.1E/Source.cpp')
+  
+  lab5.1E.vcxproj -> D:\Coding\OOP\lab5.1E\x64\Debug\lab5.1E.exe

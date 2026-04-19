@@ -1,0 +1,31 @@
+﻿  pch.cpp
+  UnitTest1.cpp
+D:\Coding\OOP\lab5.1E\lab5.1E\CharLine.h(19,31): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1E\lab5.1E\CharLine.h(28,34): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1E\lab5.1E\CharLine.h(31,44): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1E\lab5.1E\CharLine.h(44,42): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1E\lab5.1E\CharLine.cpp(9,37): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1E\lab5.1E\CharLine.cpp(38,40): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1E\lab5.1E\CharLine.cpp(46,15): warning C4267: '=': conversion from 'size_t' to 'unsigned int', possible loss of data
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1E\lab5.1E\CharLine.cpp(52,50): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+D:\Coding\OOP\lab5.1E\lab5.1E\CharLine.cpp(86,48): warning C4290: C++ exception specification ignored except to indicate a function is not __declspec(nothrow)
+  (compiling source file '/UnitTest1.cpp')
+  
+     Creating library D:\Coding\OOP\lab5.1E\x64\Debug\UnitTest1.lib and object D:\Coding\OOP\lab5.1E\x64\Debug\UnitTest1.exp
+  UnitTest1.vcxproj -> D:\Coding\OOP\lab5.1E\x64\Debug\UnitTest1.dll
